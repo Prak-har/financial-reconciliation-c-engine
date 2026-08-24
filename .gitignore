@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+
+# Executables
+*.exe
+backend
+program
+
+# Temporary CSVs
+temp_user.csv
+temp_system.csv
